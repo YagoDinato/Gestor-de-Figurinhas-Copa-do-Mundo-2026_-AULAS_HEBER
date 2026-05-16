@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Gestor de Figurinhas - Copa 2026</title>
+</head>
+<body>
+
+    <main id="Container">
+        <header class="header-copa">
+            <div class="trofeu-icon">🏆</div>
+            <h1>Copa do Mundo 2026</h1>
+            <p>Gestor de Progresso do Álbum</p>
+        </header>
+
+        <section id="Formulario">
+            <form onsubmit="event.preventDefault();">
+                
+                <div class="input-group">
+                    <label for="totalFigurinhas">Total de figurinhas do álbum</label>
+                    <input type="number" id="totalFigurinhas" placeholder="Ex: 670" min="1">
+                </div>
+
+                <div class="input-group">
+                    <label for="figurinhasColadas">Quantas você já colou?</label>
+                    <input type="number" id="figurinhasColadas" placeholder="Ex: 150" min="0">
+                </div>
+
+                <div class="input-group">
+                    <label for="figurinhasRepetidas">Quantas repetidas você tem?</label>
+                    <input type="number" id="figurinhasRepetidas" placeholder="Ex: 25" min="0">
+                </div>
+
+                <button type="button" class="btn-calcular" onclick="atualizarPainel()">
+                    Calcular Progresso
+                </button>
+                
+                <div id="painelResultado"></div>
+
+            </form>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
