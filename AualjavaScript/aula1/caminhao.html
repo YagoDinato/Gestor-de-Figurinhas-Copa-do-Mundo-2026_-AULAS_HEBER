@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="caminhao.css">
+    
+    <title>CALCULO DA VIAGEM</title>
+</head>
+
+<body>
+    <section id="Formulario">
+
+        <form onsubmit="event.preventDefault();">
+            <label for="Distancia">Digite a Distancia da Viagem (km)</label>
+            <input type="number" id="Distancia" placeholder="Ex: 260">
+
+            <label for="consumoCarro">Consumo do carro(km/litro)</label>
+            <input type="number" id="consumoCarro" placeholder="Ex: 19">
+
+            <label for="precoCombustivel">Preço do combustível (R$)</label>
+            <input type="number" id="precoCombustivel" step="0.01" placeholder="Ex: 5.50">
+
+            <button type="button" onclick="calcular()">Calcular gasto total</button>
+        </form>
+    </section>
+    <script src="caminhao.js"></script>
+</body>
+
+</html>

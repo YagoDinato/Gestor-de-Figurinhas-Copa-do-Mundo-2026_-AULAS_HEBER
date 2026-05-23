@@ -1,0 +1,20 @@
+<div id="minhaDiv" style="width: 100px; height: 100px; background: blue; color: white ">
+    passe o mouse
+</div>
+
+<input type="text" id="meuInput" placeholder="Digite algo...">
+
+<script>
+    const div = document.getElementById('minhaDiv');
+    const input = document.getElementById('meuInput');
+    
+    // --Eventos de Mouse 
+    div.onmouseover = function () {
+        this.style.background = "red"; //Muda para Vermelgo ao Entrar 
+        this.innerHTML = "Entrou!"
+    };
+
+    div.mouseout = function() {
+        this.style.background = "blue"; //Volra para Azul ao sair
+    }
+</script>
